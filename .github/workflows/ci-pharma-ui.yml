@@ -104,6 +104,7 @@ jobs:
             -Dsonar.tests=src
             -Dsonar.test.inclusions=**/*.test.js,**/*.test.jsx
             -Dsonar.javascript.lcov.reportPaths=coverage/lcov.info
+            -Dsonar.qualitygate.wait=true
 
       - name: npm audit (HIGH/CRITICAL — fail)
         run: npm audit --audit-level=high
