@@ -1,4 +1,4 @@
-# Stage 1: Build KKP
+# Stage 1: Build KKP 02
 FROM node:22-alpine AS builder
 WORKDIR /app
 COPY package*.json ./

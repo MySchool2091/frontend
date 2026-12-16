@@ -20,7 +20,7 @@ const mockChartData = [
 
 const qcData = [
   { name: 'Passed', value: 321, color: '#4CAF50' },
-  { name: 'Failed', value: 17, color: '#f44336' },
+  { name: 'Failed', value: 17, color: '#f50929' },
   { name: 'Pending', value: 24, color: '#FF9800' },
 ];
 
